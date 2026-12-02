@@ -1,4 +1,4 @@
-# Fronteratherapeutics, Inc.
+# Fronteratherapeutics
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fronteratherapeutics, Inc. is a biotechnology company focused on developing innovative therapies for rare diseases. The firm leverages advanced molecular platforms to discover and advance therapeutic candidates from preclinical research through clinical development. Their mission is to address unmet medical needs by delivering safe and effective treatments to patients worldwide, collaborating with academic institutions and industry partners to accelerate drug development.
+Fronteratherapeutics is a clinical‑stage gene‑therapy company pioneering innovative rAAV‑based treatments. The firm focuses on developing safe, effective and affordable gene‑therapy products for ophthalmology, cardiology and other serious diseases, operating R&D and GMP facilities in Boston, Shanghai and Suzhou. It collaborates with leading academic and industry experts and is backed by prominent venture‑capital investors, aiming to advance human health worldwide.
 
-**Areas:** Biotechnology · Therapeutics · Rare Diseases · Drug Development · Innovation · Healthcare
+**Areas:** Company · GeneTherapy · Biotechnology · rAAV · ClinicalStage
 
-## Fronteratherapeutics, Inc. on APIs.io
+## Fronteratherapeutics on APIs.io
 
-Everything profiled for Fronteratherapeutics, Inc. is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fronteratherapeutics/](https://apis.io/providers/fronteratherapeutics/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Fronteratherapeutics is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fronteratherapeutics/](https://apis.io/providers/fronteratherapeutics/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,17 +80,17 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fronteratherapeutics, Inc. Domain Security](https://apis.io/security/fronteratherapeutics/fronteratherapeutics-domain-security/)
+- [Fronteratherapeutics Domain Security](https://apis.io/security/fronteratherapeutics/fronteratherapeutics-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.fronteratherapeutics.com)
+- [Website](https://fronteratherapeutics.com)
 
 ## API Evangelist rating
 
-**Kin Score 2.8** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 2.4** — minimal · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
@@ -132,7 +132,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Health
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fronteratherapeutics/](https://apis.io/providers/fronteratherapeutics/).
 
@@ -140,7 +140,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fronteratherapeutics, Inc.: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fronteratherapeutics: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
